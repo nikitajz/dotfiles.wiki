@@ -1,0 +1,2 @@
+dotfiles details are in the [README.md](https://github.com/nikitajz/dotfiles/blob/master/README.md)
+This page references a few pieces of documentation that are beyond simply dotfiles, but still useful.
