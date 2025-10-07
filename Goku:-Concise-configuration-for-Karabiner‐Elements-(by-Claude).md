@@ -1,5 +1,3 @@
-# Managing Karabiner-Elements Configuration with GokuRakuJoudo
-
 ## Why Goku?
 
 Karabiner-Elements is powerful but its JSON configuration becomes unwieldy fast. A typical configuration with just 8 rules can easily exceed 1,800 lines of repetitive JSON. Enter **GokuRakuJoudo** (Goku) - a tool that compiles concise EDN format into Karabiner JSON.
@@ -54,6 +52,7 @@ gokuw
 - `O` = left_option  | `E` = right_option
 - `S` = left_shift   | `R` = right_shift
 - `F` = fn
+- `P` = caps_lock
 
 **Example:**
 ```clojure
