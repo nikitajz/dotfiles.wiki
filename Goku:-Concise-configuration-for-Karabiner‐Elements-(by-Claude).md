@@ -61,7 +61,12 @@ gokuw
 
 ;; Hyper (all right modifiers) + F
 [:!QWERf ...]
+
+;; Hyper+Escape → Toggle Caps Lock (with optional caps_lock state)
+[:!QWER#Pescape :caps_lock]
 ```
+
+**Important:** When toggling caps lock, use `#P` to make the rule work regardless of current caps lock LED state!
 
 ### Application Conditions
 
